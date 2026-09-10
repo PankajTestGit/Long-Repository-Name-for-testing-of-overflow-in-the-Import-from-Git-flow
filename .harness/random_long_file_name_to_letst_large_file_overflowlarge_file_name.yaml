@@ -3,9 +3,8 @@ pipeline:
   identifier: large_file_name
   tags: {}
   template:
-    templateRef: Shell_Pipeline
+    templateRef: Inline_Pipeline_Using_Inline_Stage_Using_Inline_Shell_Template
     versionLabel: V1
-    gitBranch: main
     templateInputs:
       stages:
         - stage:
@@ -17,10 +16,14 @@ pipeline:
                   execution:
                     steps:
                       - step:
-                          identifier: ShellScript_1
+                          identifier: S1
                           template:
                             templateInputs:
                               type: ShellScript
-                              timeout: <+input>
+                              spec:
+                                source:
+                                  type: Inline
+                                  spec:
+                                    script: <+input>
   projectIdentifier: Pankaj
   orgIdentifier: default
