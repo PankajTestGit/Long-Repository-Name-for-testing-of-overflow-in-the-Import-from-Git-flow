@@ -1,0 +1,29 @@
+pipeline:
+  name: large file name
+  identifier: large_file_name
+  tags: {}
+  template:
+    templateRef: Inline_Pipeline_Using_Inline_Stage_Using_Inline_Shell_Template
+    versionLabel: V1
+    templateInputs:
+      stages:
+        - stage:
+            identifier: S1
+            template:
+              templateInputs:
+                type: Custom
+                spec:
+                  execution:
+                    steps:
+                      - step:
+                          identifier: S1
+                          template:
+                            templateInputs:
+                              type: ShellScript
+                              spec:
+                                source:
+                                  type: Inline
+                                  spec:
+                                    script: <+input>
+  projectIdentifier: Pankaj
+  orgIdentifier: default
