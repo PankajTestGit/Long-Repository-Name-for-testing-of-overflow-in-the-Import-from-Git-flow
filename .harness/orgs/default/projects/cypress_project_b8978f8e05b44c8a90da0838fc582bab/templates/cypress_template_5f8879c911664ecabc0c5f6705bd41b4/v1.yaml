@@ -24,3 +24,10 @@ template:
             templateRef: cypress_template_1285aa7defca469ea919111e43d9908d
             versionLabel: v1
             gitBranch: main-patch
+      - stage:
+          name: cypress_stage_b0da405b4f414eb381e20bd44ca193ae
+          identifier: cypress_stage_b0da405b4f414eb381e20bd44ca193ae
+          tags: {}
+          template:
+            templateRef: cypress_template_ce5ca2de20cd473da4cb08dd98af18f3
+            versionLabel: v1
